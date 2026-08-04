@@ -1,0 +1,172 @@
+* {
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    align-items:center;
+}
+
+aside {
+    width: 250px;
+    background : hwb(217 46% 16);
+}
+img {
+    width: 800px;
+    height: 500px;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    color: #333;
+}
+
+.encabezado {
+    padding: 20px;
+    background: #fff2c7;
+}
+
+.encabezado h1 {
+    margin: 0;
+    text-align: center;
+}
+
+.contenedor {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.sidebar {
+    width: 280px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.sidebar-header h1 {
+    margin: 0;
+}
+
+.logo {
+    width: 140px;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+.filtros {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filtro-btn {
+    padding: 10px;
+    border: 1px solid #63490c;
+    border-radius: 8px;
+    background: #b49e5a;
+    cursor: pointer;
+    text-align: left;
+}
+
+.filtro-btn.active {
+    background: #fff2c7;
+    border-color: #fff2c7;
+    font-weight: bold;
+}
+
+.contenido {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #f7f7f7;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card h4 {
+    margin: 0 0 8px;
+}
+
+.card p {
+    margin: 4px 0;
+}
+
+.card button {
+    margin-top: 8px;
+    padding: 8px 10px;
+    background: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.carrito-panel {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#carrito {
+    padding-left: 20px;
+}
+
+#carrito li {
+    margin: 4px 0;
+}
+
+#pago {
+    padding: 8px;
+    margin-right: 8px;
+}
+
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #333;
+    color: white;
+}
+
+#resultado {
+    font-weight: bold;
+    color: #3b6e16;
+}
+
+@media (max-width: 768px) {
+    .contenedor {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+}
