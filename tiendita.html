@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abarrotes Pelusa</title>
+    <link rel="stylesheet" href="abarrotes.css">
+</head>
+<body>
+    <header class="encabezado">
+        <h1>Abarrotes Pelusa</h1>
+    </header>
+
+    <div class="contenedor">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1>Categorías</h1>
+                <img src="pelusa.jpg" alt="logo" class="logo">
+            </div>
+
+            <div id="filtros" class="filtros"></div>
+        </aside>
+
+        <main class="contenido">
+            <div class="productos" id="productos"></div>
+
+            <section class="carrito-panel">
+                <h3>Carrito:</h3>
+                <ul id="carrito"></ul>
+
+                <p id="total">Total: $0</p>
+
+                <input type="number" id="pago" placeholder="Pago">
+                <button onclick="cobrar()">Cobrar</button>
+
+                <p id="resultado"></p>
+            </section>
+        </main>
+    </div>
+
+    <script src="productos.js"></script>
+</body>
+</html>
